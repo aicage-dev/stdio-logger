@@ -21,6 +21,7 @@ $info = @(
     "Run ID: $runId"
     "Started: $([DateTimeOffset]::Now.ToString('o'))"
     "Working directory: $((Get-Location).ProviderPath)"
+    "PATH: $env:PATH"
     "Argument count: $($CommandLine.Count)"
 )
 for ($i = 0; $i -lt $CommandLine.Count; $i++) {

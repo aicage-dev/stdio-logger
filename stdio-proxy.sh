@@ -15,6 +15,7 @@ RUN_ID=$(cat /proc/sys/kernel/random/uuid) || exit 1
     printf 'Run ID: %s\n' "$RUN_ID"
     printf 'Started: %s\n' "$(date -Is)"
     printf 'Working directory: %s\n' "$PWD"
+    printf 'PATH: %s\n' "$PATH"
     printf 'Argument count: %s\n' "$#"
 
     i=0
